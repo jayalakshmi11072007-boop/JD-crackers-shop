@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff9f0;
+    color: #302019;
+    line-height: 1.6;
+}
+
+.site-header {
+    background: #21152f;
+    color: #f6d887;
+    text-align: center;
+    padding: 25px 16px;
+}
+
+.brand {
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.navigation {
+    background: #8f2035;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding: 14px;
+}
+
+.navigation a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.navigation a:hover { color: #f6d887; }
+
+.hero {
+    text-align: center;
+    color: white;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #29183e, #8f2035);
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 6vw, 3.6rem);
+    line-height: 1.15;
+    margin: 12px 0;
+}
+
+.hero p { margin: 10px auto 20px; }
+
+.eyebrow {
+    color: #c18b31;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px 19px;
+    margin: 8px 5px;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: .95rem;
+}
+
+.button-gold { background: #f6d887; color: #29183e; }
+.button-dark { background: #8f2035; color: white; }
+.button-light { background: white; color: #29183e; }
+.button-outline { background: transparent; color: #8f2035; border: 1px solid #8f2035; }
+
+.button:hover { opacity: .86; }
+
+.offer-banner {
+    text-align: center;
+    background: #ffedc7;
+    color: #772034;
+    padding: 36px 18px;
+}
+
+.offer-banner h2 { margin: 5px 0; }
+
+.section, .saved-section {
+    padding: 58px 20px;
+    text-align: center;
+}
+
+.section-heading { max-width: 700px; margin: 0 auto 25px; }
+.section-heading h2, .saved-section h2 { font-size: 2rem; margin: 5px 0; }
+
+.search-label {
+    display: block;
+    max-width: 600px;
+    margin: 0 auto 6px;
+    text-align: left;
+    font-weight: 700;
+}
+
+.search-box {
+    width: 100%;
+    max-width: 600px;
+    padding: 14px;
+    border: 1px solid #d8c9b9;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 28px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+    gap: 20px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.product-card, .review-card {
+    background: white;
+    border: 1px solid #f0e5d8;
+    border-radius: 14px;
+    padding: 25px 20px;
+    box-shadow: 0 5px 18px #38220e0c;
+}
+
+.product-icon { font-size: 2rem; }
+.product-category { color: #9b6b2a; font-size: .85rem; font-weight: 700; }
+.product-card h3 { color: #8f2035; margin: 8px 0; }
+.product-card p { margin-bottom: 8px; }
+.no-results { color: #8f2035; font-weight: 700; }
+
+.saved-section { background: #f5eadc; }
+.saved-list { list-style: none; max-width: 500px; margin: 18px auto; }
+.saved-list li { padding: 9px; border-bottom: 1px solid #dfcdb9; }
+.empty-list { color: #76685d; }
+
+.reviews-section { background: #fff; }
+.review-card { max-width: 550px; margin: 0 auto; }
+.review-card span { display: block; color: #9b6b2a; font-weight: 700; margin-top: 10px; }
+
+.contact-section {
+    background: #29183e;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.contact-section h2 { font-size: 2rem; margin: 5px 0 10px; }
+.contact-section .eyebrow { color: #f6d887; }
+
+.map-section iframe {
+    width: 100%;
+    max-width: 850px;
+    height: 300px;
+    border: 0;
+    border-radius: 12px;
+}
+
+.notice {
+    max-width: 950px;
+    margin: 0 auto 35px;
+    padding: 18px;
+    background: #fff0d9;
+    border-left: 4px solid #a3263c;
+    font-size: .9rem;
+}
+
+footer {
+    background: #21152f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer h2 { color: #f6d887; letter-spacing: 2px; }
+
+@media (max-width: 600px) {
+    .navigation { gap: 8px 14px; }
+    .hero { padding: 72px 18px; }
+    .section, .saved-section { padding: 42px 16px; }
+    .contact-actions { display: flex; flex-direction: column; align-items: center; }
+    .contact-actions .button { width: min(100%, 260px); }
+}
